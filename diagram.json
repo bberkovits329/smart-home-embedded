@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "author": "team",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-membrane-keypad",
+      "id": "keypad",
+      "top": -360,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd",
+      "top": -330,
+      "left": 330,
+      "attrs": {
+        "pins": "i2c"
+      }
+    },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb",
+      "top": 40,
+      "left": 420,
+      "attrs": {
+        "common": "cathode"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 20,
+      "left": 330,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 60,
+      "left": 330,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 100,
+      "left": 330,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo",
+      "top": 150,
+      "left": 480,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer",
+      "top": 270,
+      "left": 330,
+      "attrs": {
+        "volume": "0.1"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 300,
+      "left": 200,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-ntc-temperature-sensor",
+      "id": "ntc",
+      "top": 300,
+      "left": 40,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "uno:4",
+      "keypad:R1",
+      "green",
+      []
+    ],
+    [
+      "uno:7",
+      "keypad:R2",
+      "green",
+      []
+    ],
+    [
+      "uno:8",
+      "keypad:R3",
+      "green",
+      []
+    ],
+    [
+      "uno:11",
+      "keypad:R4",
+      "green",
+      []
+    ],
+    [
+      "uno:12",
+      "keypad:C1",
+      "blue",
+      []
+    ],
+    [
+      "uno:13",
+      "keypad:C2",
+      "blue",
+      []
+    ],
+    [
+      "uno:A1",
+      "keypad:C3",
+      "blue",
+      []
+    ],
+    [
+      "uno:A2",
+      "keypad:C4",
+      "blue",
+      []
+    ],
+    [
+      "uno:GND.2",
+      "lcd:GND",
+      "black",
+      []
+    ],
+    [
+      "uno:5V",
+      "lcd:VCC",
+      "red",
+      []
+    ],
+    [
+      "uno:A4",
+      "lcd:SDA",
+      "orange",
+      []
+    ],
+    [
+      "uno:A5",
+      "lcd:SCL",
+      "yellow",
+      []
+    ],
+    [
+      "uno:3",
+      "r1:1",
+      "red",
+      []
+    ],
+    [
+      "uno:5",
+      "r2:1",
+      "green",
+      []
+    ],
+    [
+      "uno:6",
+      "r3:1",
+      "blue",
+      []
+    ],
+    [
+      "r1:2",
+      "rgb:R",
+      "red",
+      []
+    ],
+    [
+      "r2:2",
+      "rgb:G",
+      "green",
+      []
+    ],
+    [
+      "r3:2",
+      "rgb:B",
+      "blue",
+      []
+    ],
+    [
+      "rgb:COM",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "uno:9",
+      "servo:PWM",
+      "orange",
+      []
+    ],
+    [
+      "uno:5V",
+      "servo:V+",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.2",
+      "servo:GND",
+      "black",
+      []
+    ],
+    [
+      "uno:10",
+      "buzzer:2",
+      "purple",
+      []
+    ],
+    [
+      "uno:GND.2",
+      "buzzer:1",
+      "black",
+      []
+    ],
+    [
+      "uno:2",
+      "btn:1.l",
+      "green",
+      []
+    ],
+    [
+      "uno:GND.2",
+      "btn:2.l",
+      "black",
+      []
+    ],
+    [
+      "uno:A0",
+      "ntc:OUT",
+      "orange",
+      []
+    ],
+    [
+      "uno:5V",
+      "ntc:VCC",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.2",
+      "ntc:GND",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

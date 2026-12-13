@@ -26,7 +26,7 @@
 | UART | דיווח ופקודות | D0/D1 (USB), 115200 |
 
 ## ספריות וגרסאות
-LiquidCrystal I2C, Servo, Keypad (הגרסאות כפי שמותקנות ב-Wokwi / Library Manager – **למלא גרסה מדויקת**: ____ / ____ / ____).
+LiquidCrystal I2C, Servo, Keypad (הגרסאות כפי שמותקנות ב-Wokwi / Library Manager)
 
 ## מבנה הקוד
 | קובץ | תפקיד |
